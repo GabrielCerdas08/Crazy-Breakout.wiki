@@ -2,7 +2,8 @@
 
 ***
 
-Creamos muchos bloques, en sprites, que no estan relacionados directamente, pero que cumplen una función parecida.
+Abstract factory: Este patrón se caracteriza por la creación de conjuntos o familias de objetos relacionados sin especificar el nombre de la clase.
+En este caso, se crearon muchos bloques, en sprites, con un objetivo final diferente, y estos no estan directamente relacionados, pero que cumplen una función parecida.
 
 ***
 
