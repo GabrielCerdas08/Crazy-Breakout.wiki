@@ -1,0 +1,1 @@
+El juego en su completitud funciona gracias a una sola iteración, un loop que constantemente se actualiza para hacerlo funcionar.
