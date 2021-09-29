@@ -1,1 +1,1 @@
-El juego en su completitud funciona gracias a una sola iteración, un loop que constantemente se actualiza para hacerlo funcionar.
+Se usan iteraciones y ciclos. Estos se usan para estar constantemente revisando los diferentes eventos y así darle un funcionamiento continuo al juego. El ciclo se usa estableciendo las caracteristicas de movimiento necesarias para un objeto, es decir, un ciclo especifico se encarga de estar verificando y repitiendo un comportamiento necesario para un objetivo en especifico.
