@@ -1,1 +1,1 @@
-* https://estudianteccr-my.sharepoint.com/:i:/g/personal/joseandresquiros08_estudiantec_cr/EYwPEYufAEpCpyDVKEFUVoQBW_FAkAE-dgmlVgc1EFqaXQ?e=O9gm62
+![Imagen](https://cdn.discordapp.com/attachments/734128601888194661/893285704686256178/classDiagram.png)
